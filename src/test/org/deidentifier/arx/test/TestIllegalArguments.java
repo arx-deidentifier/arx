@@ -19,13 +19,17 @@ package org.deidentifier.arx.test;
 
 import java.io.IOException;
 
-import org.deidentifier.arx.*;
+import org.deidentifier.arx.ARXAnonymizer;
+import org.deidentifier.arx.ARXConfiguration;
+import org.deidentifier.arx.AttributeType;
 import org.deidentifier.arx.AttributeType.Hierarchy;
 import org.deidentifier.arx.AttributeType.Hierarchy.DefaultHierarchy;
+import org.deidentifier.arx.Data;
 import org.deidentifier.arx.Data.DefaultData;
 import org.deidentifier.arx.criteria.DistinctLDiversity;
 import org.deidentifier.arx.criteria.KAnonymity;
 import org.deidentifier.arx.criteria.PopulationUniqueness;
+import org.deidentifier.arx.ARXPopulationModel;
 import org.deidentifier.arx.risk.RiskModelPopulationUniqueness;
 import org.junit.Assert;
 import org.junit.Before;
